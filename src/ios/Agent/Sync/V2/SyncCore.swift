@@ -298,7 +298,7 @@ final class SyncCore {
                 }
             }
         }
-        m.start(queue: DispatchQueue(label: "com.openminis.sync.pathMonitor"))
+        m.start(queue: DispatchQueue(label: "com.zkl2333.openminis.sync.pathMonitor"))
         pathMonitor = m
     }
 

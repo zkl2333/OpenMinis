@@ -128,9 +128,9 @@ by hand.
 open src/ios/Minis.xcodeproj
 ```
 
-Select the **Minis** scheme and build. For a device build, set your own team
-under *Signing & Capabilities* — the project ships with an empty
-`DEVELOPMENT_TEAM`.
+Select the **Minis** scheme and build. This fork sets `DEVELOPMENT_TEAM` to
+`FF626RNCT6` for private Internal TestFlight signing under that Apple team.
+Bundle IDs use the `com.zkl2333.openminis` family (not official OpenMinis IDs).
 
 From the command line:
 
